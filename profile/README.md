@@ -1,1 +1,1 @@
-Building the future of onchain coordination.
+Building the operating stack for token-native ventures.
